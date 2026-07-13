@@ -1,0 +1,9 @@
+[
+{"id":1,"name":"猎手手套","type":"Equipment","icon":"HunterGlove"},
+{"id":2,"name":"弓","type":"Equipment","icon":"Bow"},
+{"id":3,"name":"盔甲","type":"Equipment","icon":"Plate"},
+{"id":4,"name":"剑","type":"Equipment","icon":"Sword"},
+{"id":5,"name":"礼品","type":"Goods","icon":"Gift"},
+{"id":6,"name":"宝石","type":"Goods","icon":"Gem"},
+{"id":7,"name":"扫荡卷","type":"Goods","icon":"SweepTicket"}
+]
